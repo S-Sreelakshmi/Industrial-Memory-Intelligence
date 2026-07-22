@@ -2,7 +2,7 @@
 
 > AI-powered industrial safety platform — hackathon prototype
 > Detects compound risk conditions in real time and explains them using historical incident precedent.
-
+https://industrial-memory-intelligence.onrender.com
 ---
 
 ## Quick Start
