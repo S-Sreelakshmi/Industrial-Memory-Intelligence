@@ -1,0 +1,9 @@
+{
+  "gas_ppm": 0.35402190685272217,
+  "gas_rate_of_change": 0.11534623801708221,
+  "permit_active": 0.07479562610387802,
+  "permit_type_enc": 0.12168721854686737,
+  "permit_distance_m": 0.09670644253492355,
+  "maintenance_active": 0.13150495290756226,
+  "shift_change_proximity_minutes": 0.10593762248754501
+}

@@ -1,0 +1,53 @@
+{
+  "scenario_name": "vizag_pattern",
+  "zone_id": "ZONE_4",
+  "description": "Coke oven battery gas leak scenario with confined space maintenance",
+  "duration_seconds": 120,
+  "steps": [
+    {
+      "time_seconds": 0,
+      "gas_ppm": 120.0,
+      "permit_active": true,
+      "permit_type": "confined_space",
+      "permit_distance_m": 45.0,
+      "maintenance_active": false,
+      "shift_change_proximity_minutes": 40.0
+    },
+    {
+      "time_seconds": 30,
+      "gas_ppm": 350.0,
+      "permit_active": true,
+      "permit_type": "confined_space",
+      "permit_distance_m": 30.0,
+      "maintenance_active": true,
+      "shift_change_proximity_minutes": 25.0
+    },
+    {
+      "time_seconds": 60,
+      "gas_ppm": 700.0,
+      "permit_active": true,
+      "permit_type": "confined_space",
+      "permit_distance_m": 20.0,
+      "maintenance_active": true,
+      "shift_change_proximity_minutes": 15.0
+    },
+    {
+      "time_seconds": 90,
+      "gas_ppm": 1100.0,
+      "permit_active": true,
+      "permit_type": "confined_space",
+      "permit_distance_m": 12.0,
+      "maintenance_active": true,
+      "shift_change_proximity_minutes": 10.0
+    },
+    {
+      "time_seconds": 120,
+      "gas_ppm": 1450.0,
+      "permit_active": true,
+      "permit_type": "confined_space",
+      "permit_distance_m": 12.0,
+      "maintenance_active": true,
+      "shift_change_proximity_minutes": 8.0
+    }
+  ]
+}

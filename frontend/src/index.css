@@ -1,0 +1,85 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* ── Reset ───────────────────────────────────────────────────────────────── */
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+html, body, #root {
+  height: 100%;
+  overflow: hidden;
+}
+
+body {
+  background: #03040a;
+  color: #e4e7ef;
+  font-family: 'Inter', system-ui, sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+/* ── Scrollbar ───────────────────────────────────────────────────────────── */
+::-webkit-scrollbar { width: 4px; height: 4px; }
+::-webkit-scrollbar-track { background: #090d14; }
+::-webkit-scrollbar-thumb { background: #1e293b; border-radius: 3px; }
+::-webkit-scrollbar-thumb:hover { background: #334155; }
+
+/* ── Panel base card ─────────────────────────────────────────────────────── */
+.panel {
+  background: #0b0f18;
+  border: 1px solid #1a2234;
+  border-radius: 10px;
+  overflow: hidden;
+}
+
+/* ── Scanlines overlay (terminal / monitor feel) ─────────────────────────── */
+.scanlines {
+  position: relative;
+}
+.scanlines::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  border-radius: inherit;
+  background: repeating-linear-gradient(
+    0deg,
+    transparent,
+    transparent 2px,
+    rgba(0, 0, 0, 0.04) 2px,
+    rgba(0, 0, 0, 0.04) 4px
+  );
+}
+
+/* ── Status glow shadows ─────────────────────────────────────────────────── */
+.shadow-crit-glow { box-shadow: 0 0 24px rgba(239,68,68,0.12), 0 0 4px rgba(239,68,68,0.06); }
+.shadow-warn-glow { box-shadow: 0 0 20px rgba(245,158,11,0.10), 0 0 4px rgba(245,158,11,0.05); }
+.shadow-safe-glow { box-shadow: 0 0 16px rgba(16,185,129,0.08); }
+
+/* ── Lead-time badge pulse ───────────────────────────────────────────────── */
+@keyframes leadBadgePulse {
+  0%, 100% { transform: scale(1); }
+  50%       { transform: scale(1.03); }
+}
+.lead-badge-active {
+  animation: leadBadgePulse 1.8s ease-in-out infinite;
+}
+
+/* ── Trace log entry slide-in ────────────────────────────────────────────── */
+@keyframes logEntry {
+  from { opacity: 0; transform: translateX(-6px); }
+  to   { opacity: 1; transform: translateX(0); }
+}
+.log-entry { animation: logEntry 0.18s ease-out; }
+
+/* ── Fade-in utility ─────────────────────────────────────────────────────── */
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(4px); }
+  to   { opacity: 1; transform: translateY(0); }
+}
+.animate-fade-in { animation: fadeIn 0.4s ease-out forwards; }
+
+/* ── Font mono override ──────────────────────────────────────────────────── */
+.font-mono {
+  font-family: 'JetBrains Mono', 'Fira Code', 'Consolas', monospace !important;
+}

@@ -1,0 +1,308 @@
+[
+  {
+    "id": "INC-001",
+    "incident_name": "Visakhapatnam Steel Plant Coke Oven Battery Explosion",
+    "date": "2025-01-14",
+    "zone_type": "coke_processing",
+    "narrative": "In the early hours of 14 January 2025, pressure sensors on Coke Oven Battery No. 7 at the Visakhapatnam Steel Plant began registering a sustained upward drift in coke oven gas concentration. Over approximately three to four hours, readings climbed from a baseline near 350 ppm to values exceeding 1,400 ppm. This gradual rate of change went undetected by static high-threshold alarm logic, which was configured to respond only to instantaneous threshold crossings rather than trend patterns. A confined space entry permit had been issued for routine refractory inspection approximately 12 meters from the primary sensor cluster. That permit was not reviewed or suspended as gas levels rose. Simultaneously, a shift handover was in progress; the outgoing supervisor verbally communicated the rising readings to the incoming team but no formal escalation was initiated, and the written handover log omitted sensor trend data. At approximately 06:40, ignition occurred near the battery top deck. The precise ignition source was not established in preliminary reports, but likely candidates included electrical equipment operating inside the vault and residual heat from prior oven pushing operations. The deflagration caused significant structural damage. The incident represents a textbook compound-risk scenario: gradual sensor drift, an active confined space permit in proximity, maintenance personnel on-site, and organizational fragility at shift changeover.",
+    "regulatory_violations": [
+      "OISD-STD-105 Clause 7.3: Permit-to-Work system failure — confined space entry permit not suspended when area gas readings began sustained upward trend.",
+      "OISD-STD-105 Clause 12.1: Hot work and confined space activity within exclusion zone during elevated flammable gas conditions.",
+      "Factories Act 1948 Section 36: Employer failed to ensure area was free of dangerous fumes before authorising confined space entry.",
+      "Factories Act 1948 Section 36A: No continuous atmospheric monitoring conducted inside confined space during refractory inspection."
+    ],
+    "feature_snapshot": {
+      "gas_ppm": 1450.0,
+      "permit_active": true,
+      "permit_type": "confined_space",
+      "permit_distance": 12.0,
+      "maintenance_active": true,
+      "shift_change_proximity_minutes": 8.0
+    }
+  },
+  {
+    "id": "INC-002",
+    "incident_name": "Mangalore Refinery Hydrogen Sulfide Release",
+    "date": "2019-11-03",
+    "zone_type": "tank_farm",
+    "narrative": "During routine maintenance at a crude oil tank farm in Mangalore, a hot work permit was authorized for weld repairs on a secondary containment drain line. H2S sensors in the adjacent manifold area had shown a slow upward trend for approximately 90 minutes prior to work commencement, which was initially attributed to a nearby sewer cleaning operation. The permit issuer relied on a spot measurement taken at ground level rather than at the elevated platform where H2S was accumulating due to its density differential. When welding commenced, the accumulated vapour ignited, producing a localized flash fire. The incident highlighted how H2S, being heavier than air, can stratify at worker breathing zones undetected by sensors positioned at standard height. The compound risk of hot work authorized near trending sensors without re-verification of gas status before ignition caused both injuries. Two technicians sustained minor burns and were treated on-site. The causal chain demonstrates the critical failure of point-in-time gas measurement in environments with dynamic accumulation patterns.",
+    "regulatory_violations": [
+      "OISD-STD-105 Clause 7.1: Hot work permit issued without confirming area gas-free status at elevation of work activity.",
+      "Factories Act 1948 Section 36: Failure to measure H2S at worker height before authorising work in vicinity of crude storage vessels."
+    ],
+    "feature_snapshot": {
+      "gas_ppm": 820.0,
+      "permit_active": true,
+      "permit_type": "hot_work",
+      "permit_distance": 18.0,
+      "maintenance_active": true,
+      "shift_change_proximity_minutes": 35.0
+    }
+  },
+  {
+    "id": "INC-003",
+    "incident_name": "Bongaigaon Refinery Naphtha Pump Seal Fire",
+    "date": "2021-06-22",
+    "zone_type": "pump_house",
+    "narrative": "A mechanical seal on a high-pressure naphtha transfer pump had been reported as weeping for two consecutive shifts prior to the incident. A maintenance team was authorized under a hot work permit to address the leaking seal. The permit was issued without a gas test immediately preceding the start of work. Naphtha vapour had slowly accumulated in the low-lying pump house over the prior shift, with the area hydrocarbon sensor showing an upward trend for approximately 40 minutes. At the shift handover — five minutes before the incoming supervisor arrived — ignition occurred from grinding sparks. The absence of a fire watch and the failure to re-verify gas readings after the prior shift's condition change were cited as primary systemic failures. Investigation found the permit authorization was completed during the start of the outgoing shift and never re-validated before the maintenance team commenced grinding. The incident demonstrates how shift changeovers create communication gaps that delay response to rising gas trends during active maintenance near flammable liquids.",
+    "regulatory_violations": [
+      "OISD-STD-105 Clause 8.4: No fire watch posted during hot work operations in a flammable liquid pump house.",
+      "Factories Act 1948 Section 36: Failure to assess accumulated vapour risk from leaking pump seal before initiating hot work."
+    ],
+    "feature_snapshot": {
+      "gas_ppm": 650.0,
+      "permit_active": true,
+      "permit_type": "hot_work",
+      "permit_distance": 9.0,
+      "maintenance_active": true,
+      "shift_change_proximity_minutes": 5.0
+    }
+  },
+  {
+    "id": "INC-004",
+    "incident_name": "Paradip Refinery Ammonia Cooling Line Exposure",
+    "date": "2020-08-15",
+    "zone_type": "utility_area",
+    "narrative": "During scheduled maintenance of a cooling water system at Paradip Refinery, a flange on an ammonia injection line was found to be corroded beyond documented inspection limits. Removal of the flange bolt set caused a release of pressurized ammonia gas. The maintenance team had not been briefed on the ammonia hazard in the cooling circuit, and no portable gas monitors were deployed at the work location. A slow drift of ammonia readings on a nearby fixed detector had been noted for several hours but was attributed to routine process fluctuation and dismissed. Three maintenance workers suffered respiratory injuries and required medical treatment. Post-incident review found the maintenance work order contained no reference to the ammonia hazard, representing a failure in hazard communication and work planning. The causal chain includes maintenance activity on unisolated toxic lines, ignored sensor drift over several hours, and a complete absence of localized monitoring near the point of work.",
+    "regulatory_violations": [
+      "OISD-STD-105 Clause 10.2: Toxic gas emergency response plan not activated within required timeframe following atmospheric breach.",
+      "Factories Act 1948 Section 41B: Employer failed to disclose hazard information regarding ammonia in cooling circuit to workers before maintenance commencement."
+    ],
+    "feature_snapshot": {
+      "gas_ppm": 450.0,
+      "permit_active": false,
+      "permit_type": "none",
+      "permit_distance": 200.0,
+      "maintenance_active": true,
+      "shift_change_proximity_minutes": 55.0
+    }
+  },
+  {
+    "id": "INC-005",
+    "incident_name": "Gujarat Chemical Plant Chlorine-Electrical Permit Interaction",
+    "date": "2018-03-10",
+    "zone_type": "chemical_storage",
+    "narrative": "An electrical maintenance team was tasked with replacing a motor starter in a panel adjacent to a chlorine cylinder storage bay. A cylinder valve had developed a minor weeping leak identified in the morning inspection log and flagged as non-urgent. Chlorine sensor readings in the storage area had drifted upward slowly over the preceding four hours. The electrical work permit was issued without cross-referencing the inspection log entry for the leaking cylinder, as the two tracking systems were not integrated. During panel work, a spark from the starter replacement caused a minor flash in chlorine-contaminated air. No fire resulted, but two technicians experienced chlorine inhalation requiring hospital assessment. The incident demonstrated a fundamental failure: permits issued by different disciplines had no mechanism to aggregate hazard information. A leak identified by one team remained invisible to a second team operating nearby under an independent permit.",
+    "regulatory_violations": [
+      "OISD-STD-105 Clause 11.1: Electrical work conducted in classified hazardous area without area classification review at time of permit issuance.",
+      "Factories Act 1948 Section 36: Work authorised in proximity to toxic gas storage without current atmospheric monitoring at point of electrical activity."
+    ],
+    "feature_snapshot": {
+      "gas_ppm": 380.0,
+      "permit_active": true,
+      "permit_type": "electrical",
+      "permit_distance": 25.0,
+      "maintenance_active": true,
+      "shift_change_proximity_minutes": 15.0
+    }
+  },
+  {
+    "id": "INC-006",
+    "incident_name": "Assam Oil Field Wellhead Gas Blowout",
+    "date": "2020-05-27",
+    "zone_type": "wellhead",
+    "narrative": "During a workover operation on a natural gas well in Assam, a well control event began with an unexpected increase in pit gain — an early indicator of formation fluid influx. The wellhead gas sensor showed a rapid rate of change significantly exceeding the normal operational envelope. A hot work permit for chemical injection equipment had not been suspended when the well control alert was issued to the control room. Maintenance personnel were on-site conducting routine checks on a mud pump approximately 30 meters from the wellhead. The combination of a well control event in progress, an active hot work permit within the immediate radius, and maintenance activity on-site created a critical compound risk window. The subsequent uncontrolled gas release led to ignition. Post-incident investigation cited the failure to integrate real-time well control indicators with the permit management system as the primary systemic cause.",
+    "regulatory_violations": [
+      "OISD-STD-105 Clause 7.3: Permit-to-Work system failure — well control event did not trigger automatic permit suspension protocol.",
+      "Factories Act 1948 Section 36: No competent well control person present during high-risk well intervention involving gas zone."
+    ],
+    "feature_snapshot": {
+      "gas_ppm": 2100.0,
+      "permit_active": true,
+      "permit_type": "hot_work",
+      "permit_distance": 30.0,
+      "maintenance_active": true,
+      "shift_change_proximity_minutes": 22.0
+    }
+  },
+  {
+    "id": "INC-007",
+    "incident_name": "Haldia Petrochemicals Ethylene Compressor Seal Failure",
+    "date": "2017-09-08",
+    "zone_type": "compressor_house",
+    "narrative": "A mechanical seal on a high-pressure ethylene compressor failed during a maintenance window. The failure mode was a rapid leak rather than a gradual weeping, causing a fast rate of change in the compressor house hydrocarbon detector. However, the detector's baseline calibration had drifted, meaning the absolute ppm reading was lower than actual atmospheric conditions. Two maintenance technicians were inside the compressor house conducting unrelated tasks at the moment of seal failure. The shift change was three minutes away; the outgoing supervisor had not yet formally briefed the incoming team. The combination of rapid gas accumulation, miscalibrated detection, and on-site personnel during a transient maintenance window resulted in both technicians requiring emergency medical treatment. The incident established that rate-of-change detection independent of absolute threshold would have provided earlier warning, and that shift handovers represent high-vulnerability windows for emergency response.",
+    "regulatory_violations": [
+      "OISD-STD-105 Clause 9.2: Gas detector not calibrated within prescribed interval — drifted baseline contributed to delayed alarm activation.",
+      "Factories Act 1948 Section 36A: No emergency escape breathing devices provided to workers inside high-pressure ethylene compressor house."
+    ],
+    "feature_snapshot": {
+      "gas_ppm": 900.0,
+      "permit_active": false,
+      "permit_type": "none",
+      "permit_distance": 200.0,
+      "maintenance_active": true,
+      "shift_change_proximity_minutes": 3.0
+    }
+  },
+  {
+    "id": "INC-008",
+    "incident_name": "Chennai Port LPG Sphere Actuator Flash Fire",
+    "date": "2022-02-14",
+    "zone_type": "lpg_storage",
+    "narrative": "At an LPG storage facility at Chennai Port, an electrical maintenance team was dispatched to repair a faulty actuator on a sphere root valve. The actuator panel was located within the classified zone boundary of the LPG sphere. A gas sensor 14 meters from the work location had been recording a slow upward drift in LPG vapour concentration, attributed to minor fugitive emissions from a nearby loading arm flex hose. The electrical work permit was issued without a simultaneous gas reading at the actuator location; the permit-issuing authority did not have access to real-time sensor data during authorization. During actuator replacement, a loose terminal connection caused a spark. The accumulated LPG vapour ignited, causing a flash fire with burns to two technicians. Post-incident analysis confirmed that the permit system had no mechanism to cross-reference active sensor trend data at the time of permit authorization.",
+    "regulatory_violations": [
+      "OISD-STD-105 Clause 7.1: Electrical permit issued in LPG sphere classified zone without gas-free certification at work point.",
+      "Factories Act 1948 Section 36: Failure to isolate LPG source or verify gas-free status before authorising electrical ignition-risk work."
+    ],
+    "feature_snapshot": {
+      "gas_ppm": 720.0,
+      "permit_active": true,
+      "permit_type": "electrical",
+      "permit_distance": 14.0,
+      "maintenance_active": true,
+      "shift_change_proximity_minutes": 45.0
+    }
+  },
+  {
+    "id": "INC-009",
+    "incident_name": "Numaligarh Refinery FCC Catalyst H2S Confined Space",
+    "date": "2023-05-11",
+    "zone_type": "process_unit",
+    "narrative": "During a turnaround maintenance period at Numaligarh Refinery, a confined space entry permit was issued for inspection of an FCC catalyst hopper. H2S is a known byproduct of FCC catalyst decomposition under certain conditions. A fixed sensor 8 meters from the entry point showed a mild upward drift ongoing for 90 minutes before entry commenced. The initial confined space atmosphere test was conducted with a portable multigas monitor and conditions were within acceptable limits at entry. No continuous monitoring was conducted inside the space, and no attendant was stationed at the entry point as required under OISD confined space protocols. When the inspector moved deeper into the hopper, localized H2S concentrations exceeded safe limits, causing loss of consciousness and requiring rescue. The primary systemic failure was the absence of continuous internal monitoring — rendering the initial gas clearance irrelevant once conditions inside changed.",
+    "regulatory_violations": [
+      "OISD-STD-105 Clause 7.3: Confined space entry conducted without continuous H2S atmospheric monitoring inside the space.",
+      "Factories Act 1948 Section 36: No standby attendant stationed outside confined space during entry, as required."
+    ],
+    "feature_snapshot": {
+      "gas_ppm": 280.0,
+      "permit_active": true,
+      "permit_type": "confined_space",
+      "permit_distance": 8.0,
+      "maintenance_active": true,
+      "shift_change_proximity_minutes": 20.0
+    }
+  },
+  {
+    "id": "INC-010",
+    "incident_name": "Kochi Refinery Hydrocracker Hydrogen Delayed Isolation",
+    "date": "2016-07-19",
+    "zone_type": "process_unit",
+    "narrative": "A flange joint in the high-pressure hydrogen circuit of the hydrocracker unit developed a leak during normal operations. Hydrogen, being colourless and odourless, is detectable only by dedicated catalytic bead or electrochemical sensors. Two of four sensors in the unit had been taken offline for maintenance and had not yet been returned to service. The remaining sensors detected a rapid rate of change, triggering a level-one alarm. The emergency shutdown procedure required operator confirmation within two minutes; due to staffing levels during that shift and ambiguity in alarm acknowledgement procedures, the shutdown was delayed by eight minutes. The hydrogen plume reached a running pump motor and deflagrated. The incident is cited in OISD training as a case study in sensor coverage gaps, alarm response time failures, and the danger of delayed isolation during hydrogen release events.",
+    "regulatory_violations": [
+      "OISD-STD-105 Clause 9.1: Gas detectors in process unit not returned to service before resuming operations — inadequate sensor coverage.",
+      "Factories Act 1948 Section 41B: Emergency shutdown procedure not initiated within prescribed time after first hydrogen gas alarm."
+    ],
+    "feature_snapshot": {
+      "gas_ppm": 1100.0,
+      "permit_active": false,
+      "permit_type": "none",
+      "permit_distance": 200.0,
+      "maintenance_active": false,
+      "shift_change_proximity_minutes": 70.0
+    }
+  },
+  {
+    "id": "INC-011",
+    "incident_name": "Panipat Refinery Propane Release Hot Work Ignition",
+    "date": "2019-04-03",
+    "zone_type": "fractionation",
+    "narrative": "A propane release occurred from a corroded instrument impulse line in the gas fractionation unit. Fixed detectors registered readings above 10% LEL — the OISD threshold requiring automatic hot work permit suspension. However, the hot work permit was not suspended, and a crew conducting weld repairs on a non-process line approximately 22 meters away was not informed of the gas detection event. Maintenance personnel were simultaneously working on a heat exchanger in the same unit. Shift change was 12 minutes away. The gas cloud migrated to the welding location and ignited. Root cause investigation found that the gas alarm had been acknowledged at the control room but field action — permit suspension and area evacuation — had not been executed before ignition. The permit system was not electronically integrated with the gas detection system, causing a breakdown in communication during the shift transition window.",
+    "regulatory_violations": [
+      "OISD-STD-105 Clause 8.1: Hot work permit not suspended upon detection of hydrocarbon gas concentration above 10% LEL in the work area.",
+      "Factories Act 1948 Section 36: Workers not evacuated from hazardous zone upon gas detection alarm activation."
+    ],
+    "feature_snapshot": {
+      "gas_ppm": 560.0,
+      "permit_active": true,
+      "permit_type": "hot_work",
+      "permit_distance": 22.0,
+      "maintenance_active": true,
+      "shift_change_proximity_minutes": 12.0
+    }
+  },
+  {
+    "id": "INC-012",
+    "incident_name": "Dahej LNG Terminal Boiloff Gas Near-Miss",
+    "date": "2021-11-29",
+    "zone_type": "lng_terminal",
+    "narrative": "During an LNG cargo transfer operation at Dahej terminal, boiloff gas from the cargo arms began accumulating in a low-lying area of the jetty structure due to an unexpected change in wind direction. Fixed sensors registered a slow but sustained upward drift in methane concentration. Maintenance personnel were simultaneously conducting routine inspection work on jetty safety equipment — scheduled independently of the ship transfer operation — and had not been briefed on the boiloff accumulation condition. Concentrations did not reach ignition threshold and no incident resulted, but a near-miss report captured the compound risk: slow gas accumulation, maintenance personnel on-site, and absence of inter-team communication about changing atmospheric conditions. The near-miss was incorporated into OISD training materials to illustrate how independent maintenance and process operations can combine to create unrecognized gas hazard exposure.",
+    "regulatory_violations": [
+      "OISD-STD-105 Clause 10.1: Boiloff gas management procedure not enforced during simultaneous marine transfer and jetty maintenance operations.",
+      "Factories Act 1948 Section 41B: Hazard information regarding boiloff gas accumulation not communicated to maintenance personnel operating on jetty."
+    ],
+    "feature_snapshot": {
+      "gas_ppm": 340.0,
+      "permit_active": false,
+      "permit_type": "none",
+      "permit_distance": 200.0,
+      "maintenance_active": true,
+      "shift_change_proximity_minutes": 60.0
+    }
+  },
+  {
+    "id": "INC-013",
+    "incident_name": "Vizag Fertilizer Ammonia Synthesis Confined Space Release",
+    "date": "2015-08-20",
+    "zone_type": "synthesis_loop",
+    "narrative": "At a fertilizer manufacturing complex, a confined space entry was authorized for inspection of a synthesis loop vessel manway. Adjacent heat exchanger equipment remained in a pressurized state — a deviation from the standard isolation requirement — because a full unit shutdown was not feasible within the planned window. Ammonia concentration sensors in the area had been drifting upward for approximately 50 minutes, consistent with slow fugitive emissions from the pressurized exchanger. Maintenance personnel were on-site conducting gasket replacement work 17 meters from the confined space entry point. Seven minutes before the planned shift handover, the entry team commenced descent. A sudden release from the exchanger caused a rapid escalation of ammonia concentration inside and around the confined space. Two workers required hospitalization. The incident highlighted the critical risk of confined space entry adjacent to pressurized equipment, and the inadequacy of static point-in-time gas testing in dynamic process environments during shift transitions.",
+    "regulatory_violations": [
+      "OISD-STD-105 Clause 7.3: Confined space entry permitted while adjacent process equipment remained in pressurised operational state.",
+      "Factories Act 1948 Section 36: No atmospheric retesting conducted after process equipment state change near active confined space entry."
+    ],
+    "feature_snapshot": {
+      "gas_ppm": 780.0,
+      "permit_active": true,
+      "permit_type": "confined_space",
+      "permit_distance": 17.0,
+      "maintenance_active": true,
+      "shift_change_proximity_minutes": 7.0
+    }
+  },
+  {
+    "id": "INC-014",
+    "incident_name": "Jamnagar FGS Compressor Building Electrical Flash Fire",
+    "date": "2024-03-05",
+    "zone_type": "compressor_house",
+    "narrative": "An electrical isolation team entered the fuel gas system compressor building to carry out a live panel isolation under an electrical work permit. A small persistent hydrocarbon leak from a compressor discharge valve packing had been accumulating in the building over the preceding shift. The building ventilation system had been operating at reduced capacity due to fan belt replacement earlier that day. Sensor readings inside the building showed an incrementally rising trend that was not reviewed during permit authorization. The electrical work involved removal of a fuse carrier — an action capable of producing a spark. The resulting flash fire caused minor burns to one team member. Post-incident, the facility implemented a mandatory rate-of-change review as part of the electrical permit authorization checklist, specifically to prevent electrical work in spaces with undetected gradual gas accumulation.",
+    "regulatory_violations": [
+      "OISD-STD-105 Clause 7.1: Electrical work permit issued in compressor building without gas clearance and without ventilation adequacy check.",
+      "Factories Act 1948 Section 36: Employer failed to provide continuous gas monitoring for workers during live electrical isolation work in hydrocarbon environment."
+    ],
+    "feature_snapshot": {
+      "gas_ppm": 830.0,
+      "permit_active": true,
+      "permit_type": "electrical",
+      "permit_distance": 11.0,
+      "maintenance_active": true,
+      "shift_change_proximity_minutes": 25.0
+    }
+  },
+  {
+    "id": "INC-015",
+    "incident_name": "Hazira Gas Terminal Amine Unit Hot Work Ignition",
+    "date": "2022-09-17",
+    "zone_type": "gas_processing",
+    "narrative": "At a gas processing terminal, a rich amine solution line developed a weeping flange leak releasing hydrogen sulfide and hydrocarbon vapours into the amine unit area. A hot work permit was active for welding structural members approximately 28 meters from the leak — outside the standard exclusion radius. As the gas cloud expanded downwind, sensor readings at the exclusion zone boundary crossed 5% LEL. Per OISD-STD-105, this threshold should have triggered automatic permit suspension and extension of the exclusion zone. This action was not taken. Maintenance personnel were working inside the amine unit on pump overhaul tasks. The gas cloud eventually reached the welding location, and ignition occurred approximately 22 minutes after the 5% LEL threshold was first crossed. The primary causal failure was the absence of a dynamic, sensor-integrated exclusion zone management system linked to the permit authority.",
+    "regulatory_violations": [
+      "OISD-STD-105 Clause 8.2: Hot work permit exclusion radius not extended when gas reading exceeded 5% LEL in the adjacent area.",
+      "Factories Act 1948 Section 36: Workers not withdrawn from hazardous zone upon gas alarm, pending atmosphere re-verification."
+    ],
+    "feature_snapshot": {
+      "gas_ppm": 490.0,
+      "permit_active": true,
+      "permit_type": "hot_work",
+      "permit_distance": 28.0,
+      "maintenance_active": true,
+      "shift_change_proximity_minutes": 40.0
+    }
+  },
+  {
+    "id": "INC-016",
+    "incident_name": "Mathura Refinery VDU Flash Fire at Shift Changeover",
+    "date": "2026-02-18",
+    "zone_type": "fractionation",
+    "narrative": "A vacuum distillation unit at Mathura Refinery experienced a flash fire during a shift transition period. A drain line on a heavy gas oil stripper had been partially plugged, and maintenance personnel were in the process of clearing it under a hot work permit. The hydrocarbon gas concentration in the area had been steadily rising for 45 minutes, registering a clear upward trend on a nearby detector. The rising trend was not communicated to the incoming shift crew, who arrived 10 minutes before the incident. The welding crew continued operations, unaware of the accumulating vapour. An ignition occurred when welding sparks contacted the gas cloud. Root cause investigation cited the failure to suspend hot work when gas levels began trending upward, and the absence of effective shift handover communication regarding ongoing gas accumulation conditions in the active work zone.",
+    "regulatory_violations": [
+      "OISD-STD-105 Clause 8.1: Hot work permit not suspended upon sustained upward trend of hydrocarbon gas readings in work area.",
+      "Factories Act 1948 Section 36: Workers not evacuated from area upon confirmed gas trend requiring permit re-evaluation."
+    ],
+    "feature_snapshot": {
+      "gas_ppm": 620.0,
+      "permit_active": true,
+      "permit_type": "hot_work",
+      "permit_distance": 15.0,
+      "maintenance_active": true,
+      "shift_change_proximity_minutes": 10.0
+    }
+  }
+]
